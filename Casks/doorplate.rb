@@ -1,6 +1,6 @@
 cask "doorplate" do
-  version "0.8.0"
-  sha256 "fdd5a712300cea3cfd925cc415a04212343d9b37c0bd5c496214ac72b2ec9879"
+  version "0.9.0"
+  sha256 "39ae8f568e3b35b46c098481c5bde0ff83e291528393ee2b85c8f8e21433509f"
 
   url "https://github.com/junjuny0227/Doorplate/releases/download/v#{version}/Doorplate-#{version}.zip"
   name "Doorplate"
@@ -11,6 +11,7 @@ cask "doorplate" do
   depends_on macos: :sonoma
 
   app "Doorplate.app"
+  binary "#{appdir}/Doorplate.app/Contents/MacOS/doorplate-mcp"
 
   zap trash: "~/Library/Preferences/io.github.junjuny0227.doorplate.plist"
 
