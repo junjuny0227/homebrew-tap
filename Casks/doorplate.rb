@@ -1,6 +1,6 @@
 cask "doorplate" do
-  version "0.7.0"
-  sha256 "9943afb75307a351546e7fe50b6ce1a0a2c36bd89deba1db1cb767c0e82ca554"
+  version "0.8.0"
+  sha256 "fdd5a712300cea3cfd925cc415a04212343d9b37c0bd5c496214ac72b2ec9879"
 
   url "https://github.com/junjuny0227/Doorplate/releases/download/v#{version}/Doorplate-#{version}.zip"
   name "Doorplate"
